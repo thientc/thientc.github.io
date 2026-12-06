@@ -16,8 +16,6 @@ a:hover{color:#f2c58a}
 b{color:#efe9dc;font-weight:600}
 h1{color:#f2ede1;font-weight:normal;font-size:30px;margin:0 0 2px}
 h2{font-weight:normal;font-variant:small-caps;letter-spacing:.04em;font-size:21px;margin:40px 0 10px;border-bottom:1px solid #34312b;padding-bottom:2px;color:#efe9dc}
-.top{overflow:hidden}
-.top img{float:right;width:150px;margin:4px 0 12px 24px;border:1px solid #34312b;filter:grayscale(15%)}
 .role{color:#9a9486;margin:0 0 14px}
 .links{font-size:15px}
 p{margin:0 0 12px}
@@ -32,14 +30,15 @@ table{border-collapse:collapse;width:100%;font-size:15.5px}
 td{vertical-align:top;padding:5px 0;border-bottom:1px dotted #34312b}
 td:first-child{white-space:nowrap;padding-right:14px;color:#9a9486}
 footer{margin-top:50px;font-size:14px;color:#6f6a60}
-@media(max-width:560px){.top img{float:none;display:block;margin:0 0 16px}.d{display:block;width:auto}}
+.proj p{margin:0 0 8px}
+.proj .meta{font-size:15px;color:#9a9486}
+@media(max-width:560px){.d{display:block;width:auto}}
 </style>
 </head>
 <body>
 <div class="page">
 
 <div class="top">
-<img src="images/thientc.jpg" alt="Tran Chi Thien">
 <h1>Tran Chi Thien</h1>
 <p class="role">Director of Cyber Offensive Security, VinSOC &middot; Researcher, VinUni<br>Ho Chi Minh City, Vietnam</p>
 <p>I work on finding software vulnerabilities automatically. My PhD at MIPT (2023), done while I was at ISP RAS in Moscow, was about generating fuzz targets for C/C++ libraries, which became the tool <a href="https://github.com/ispras/Futag">Futag</a>. These days I mostly look at how large language models can help with vulnerability hunting, and at the security of AI/ML systems themselves.</p>
@@ -55,6 +54,14 @@ footer{margin-top:50px;font-size:14px;color:#6f6a60}
 <li><span class="d">Jun 2026</span>Talk on VulnHunterX at HKHACK 2026, Hong Kong.</li>
 <li><span class="d">May 2026</span>Talk on VulnHunterX at Ivannikov Readings 2026.</li>
 </ul>
+
+<h2>Selected projects</h2>
+<div class="proj">
+<p><b><a href="https://github.com/ispras/Futag">Futag</a></b> &mdash; automated fuzz target generator for software libraries.</p>
+<p>Writing fuzz targets by hand for a large C/C++ library is slow, so most of its API never gets fuzzed. Futag analyzes the library with Clang while it builds, records its types, functions and the dependencies between them, and then generates fuzz targets for libFuzzer or AFL++. If code that uses the library is available, it also extracts real call sequences from it and builds targets from those contexts.</p>
+<p>Applied to json-c, PostgreSQL, curl, OpenSSL, pugixml and libopus; for json-c it generated over 3,000 targets in three minutes. Bugs found and fixed upstream in libpng, tinyxml2 and pugixml.</p>
+<p class="meta">C++ / Python &middot; built on LLVM and Clang &middot; GPL-3.0 &middot; developed at ISP RAS, lead author &middot; <a href="https://github.com/ispras/Futag">github.com/ispras/Futag</a></p>
+</div>
 
 <h2>Talks</h2>
 <ul>
