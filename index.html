@@ -1,191 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Researcher Introduction</title>
-  <style>
-    /* Reset & Base */
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-    body {
-      font-family: "Segoe UI", Roboto, Arial, sans-serif;
-      background: linear-gradient(135deg, #f0f4f9, #e6ecf5);
-      color: #333;
-      line-height: 1.6;
-    }
-
-    /* Container */
-    .container {
-      max-width: 900px;
-      margin: 50px auto;
-      padding: 40px;
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-      animation: fadeIn 0.8s ease-in-out;
-    }
-
-    /* Profile Section */
-    .profile {
-      text-align: center;
-      margin-bottom: 30px;
-    }
-    .profile img {
-      width: 220px;
-      height: 220px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 6px solid #e6ecf5;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-      margin-bottom: 15px;
-    }
-    .profile h1 {
-      font-size: 28px;
-      font-weight: 700;
-      color: #1a237e;
-      margin-bottom: 5px;
-    }
-    .profile p {
-      font-size: 16px;
-      color: #555;
-    }
-
-    /* Section Headers */
-    h2 {
-      font-size: 20px;
-      color: #1a237e;
-      border-left: 4px solid #3949ab;
-      padding-left: 10px;
-      margin: 25px 0 10px;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-
-    /* Lists */
-    ul, ol {
-      padding-left: 25px;
-      margin-bottom: 15px;
-    }
-    li {
-      margin-bottom: 8px;
-    }
-    b {
-      color: #000;
-    }
-
-    /* Links */
-    a {
-      color: #3949ab;
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-    a:hover {
-      color: #1a237e;
-      text-decoration: underline;
-    }
-
-    /* Contact */
-    .contact {
-      margin-top: 20px;
-      font-size: 15px;
-    }
-
-    /* Animation */
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Responsive */
-    @media (max-width: 600px) {
-      .container {
-        padding: 20px;
-      }
-      .profile img {
-        width: 150px;
-        height: 150px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tran Chi Thien</title>
+<meta name="description" content="Tran Chi Thien, Director of Cyber Offensive Security at VinSOC and researcher at VinUni. Fuzzing, program analysis, LLM-assisted vulnerability discovery.">
+<style>
+body{margin:0;background:#161513;color:#d9d4c7;font:17px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.page{max-width:720px;margin:0 auto;padding:48px 22px 80px}
+a{color:#e0a05a;text-decoration-color:#6b5235;text-underline-offset:2px}
+a:visited{color:#c98f52}
+a:hover{color:#f2c58a}
+::selection{background:#4a3a24}
+b{color:#efe9dc;font-weight:600}
+h1{color:#f2ede1;font-weight:normal;font-size:30px;margin:0 0 2px}
+h2{font-weight:normal;font-variant:small-caps;letter-spacing:.04em;font-size:21px;margin:40px 0 10px;border-bottom:1px solid #34312b;padding-bottom:2px;color:#efe9dc}
+.top{overflow:hidden}
+.top img{float:right;width:150px;margin:4px 0 12px 24px;border:1px solid #34312b;filter:grayscale(15%)}
+.role{color:#9a9486;margin:0 0 14px}
+.links{font-size:15px}
+p{margin:0 0 12px}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:9px}
+.news li{list-style:none;margin-left:-20px}
+.d{display:inline-block;width:82px;color:#8a8478;font-size:15px}
+.t{font-style:italic}
+.v{color:#9a9486}
+.small{font-size:15px;color:#9a9486}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+td{vertical-align:top;padding:5px 0;border-bottom:1px dotted #34312b}
+td:first-child{white-space:nowrap;padding-right:14px;color:#9a9486}
+footer{margin-top:50px;font-size:14px;color:#6f6a60}
+@media(max-width:560px){.top img{float:none;display:block;margin:0 0 16px}.d{display:block;width:auto}}
+</style>
 </head>
 <body>
-  <div class="container">
-    <div class="profile">
-      <img src="images/thientc.jpg" alt="thientc's Photo">
-      <h1>Dr. Tran Chi Thien</h1>
-      <p>Researcher in Computer Science and Cyber Security</p>
-      <p>Researcher at VinSOC · Lecturer at Ton Duc Thang University</p>
-    </div>
+<div class="page">
 
-    <h2>Research Interests</h2>
-    <ul>
-      <li>Cyber Security</li>
-      <li>Static/Dynamic Analysis</li>
-      <li>Artificial Intelligence Security</li>
-    </ul>
+<div class="top">
+<img src="images/thientc.jpg" alt="Tran Chi Thien">
+<h1>Tran Chi Thien</h1>
+<p class="role">Director of Cyber Offensive Security, VinSOC &middot; Researcher, VinUni<br>Ho Chi Minh City, Vietnam</p>
+<p>I work on finding software vulnerabilities automatically. My PhD at MIPT (2023), done while I was at ISP RAS in Moscow, was about generating fuzz targets for C/C++ libraries, which became the tool <a href="https://github.com/ispras/Futag">Futag</a>. These days I mostly look at how large language models can help with vulnerability hunting, and at the security of AI/ML systems themselves.</p>
+<p>At VinSOC I lead the offensive security team; at VinUni I do research on AI security and automated vulnerability discovery. Before that I taught operating systems, network security and digital forensics at Ton Duc Thang University and FPT University.</p>
+<p class="links"><a href="https://orcid.org/0000-0003-3591-872X">ORCID</a> &middot; <a href="https://github.com/thientc">GitHub</a> &middot; <a href="https://www.linkedin.com/in/thientc/">LinkedIn</a></p>
+</div>
 
-    <h2>Work Experience</h2>
-    <ul>
-      <li><b>VinSOC</b> — Researcher (Oct 2025–Present), Ho Chi Minh City, Vietnam. Research on security vulnerabilities and adversarial risks across AI/ML pipelines, autonomous robotics and spaceborne systems: threat modeling, attack simulation, risk assessment and defensive frameworks.</li>
-      <li><b>Ton Duc Thang University</b> — Lecturer, Faculty of Information Technology (Jan 2025–Present), Ho Chi Minh City, Vietnam. Teaching Operating Systems, Network Programming, Network Security, Digital Forensics and Incident Response.</li>
-      <li><b>FPT University</b> — Lecturer (Sep 2023–Jan 2025).</li>
-      <li><b>ISPRAS (Russian Academy of Sciences)</b> — Team Lead (Aug 2020–Jun 2023), Moscow, Russia. Led a research team on program analysis: static analysis, fuzzing and data-flow analysis.</li>
-    </ul>
+<h2>News</h2>
+<ul class="news">
+<li><span class="d">Dec 2026</span>Finished lecturing at Ton Duc Thang University; now researcher at VinUni.</li>
+<li><span class="d">Dec 2026</span>Two WPScan reports validated (AIOS, Variation Swatches for WooCommerce).</li>
+<li><span class="d">Dec 2026</span>Three advisories published for next-firebase-auth-edge, fixed in 1.13.0.</li>
+<li><span class="d">Jun 2026</span>Talk on VulnHunterX at HKHACK 2026, Hong Kong.</li>
+<li><span class="d">May 2026</span>Talk on VulnHunterX at Ivannikov Readings 2026.</li>
+</ul>
 
-    <h2>Education</h2>
-    <ul>
-      <li><b>Tomsk Polytechnic University</b> — Engineer's degree, Computer Software Engineering (2004–2010), Grade: Excellent</li>
-      <li><b>Moscow Institute of Physics and Technology (MIPT)</b> — PhD, Computer Science (2019–2023)</li>
-      <li><b>Ho Chi Minh City University of Technology</b> — Civil Engineering (Incomplete, 2002–2004)</li>
-    </ul>
+<h2>Talks</h2>
+<ul>
+<li><span class="t">VulnHunterX: LLM-powered automated vulnerability hunting.</span> <span class="v">HKHACK 2026, HKSTP, Hong Kong, June 2026.</span> <a href="https://zone.ci/secarticles/wx/534186.html">[programme]</a></li>
+<li><span class="t">VulnHunterX: автоматизированный поиск уязвимостей с использованием LLM</span> (with Anh Quynh Nguyen). <span class="v">Ivannikov Readings, Etnomir, Russia, May 2026.</span> <a href="https://ivannikov-ws.org/#IVMEM">[programme]</a></li>
+<li><span class="t">Исследования по автоматической генерации фаззинг-оберток для функций программных библиотек</span> (with D. Ponomarev, A. Kuznetsov). <span class="v">ISPRAS Open Conference, Moscow, 2022.</span> <a href="https://www.isprasopen.ru/2022/">[programme]</a></li>
+<li><span class="t">Futag: Automated fuzz target generator for testing software libraries</span> (with S. Kurmangaleev). <span class="v">Ivannikov Memorial Workshop, 2021.</span> <a href="https://ivannikov-ws.org/2021/en/">[programme]</a></li>
+</ul>
 
-    <h2>Publications</h2>
-    <ol>
-      <li>Tran, C.T. Improving Fuzz Testing Efficiency via Automated Fuzz Target Generation. Program Comput Soft 51, 349–356 (2025). <a href="https://doi.org/10.1134/S0361768825700227">DOI</a></li>
-      <li>Tran, T.-N., Dang, H.-P., Nguyen, D.-P., Tran, C.-T., Truong, D.-T. (2026). An Artificial Intelligence Approach to Intrusion Detection in Smart Home IoT Environments. In: Computational Intelligence in Engineering Science, CCIS, pp. 578–596. Springer. <a href="https://doi.org/10.1007/978-3-032-21628-1_41">DOI</a></li>
-      <li>Tran, C.T., Van Huy, P. (2026). A Study on the Application of Large Language Models for Library Security Testing Under Low-Resource Conditions. In: ICCIES 2025. Springer. <a href="https://doi.org/10.1007/978-3-031-98164-7_19">DOI</a></li>
-      <li>C. T. Tran, D. Ponomarev, A. Kuznhesov, "Research on automatic generation of fuzz-target for software library functions," ISPRAS 2022. <a href="https://doi.org/10.1109/ISPRAS57371.2022.10076871">DOI</a></li>
-      <li>Futag - автоматический генератор фаззинг-оберток для библиотек. Ломоносовские чтения, МГУ, 2022.</li>
-      <li>Thien, T. Application of automatic code generation and fuzzing technology for C/C++ library testing. En&T 2022.</li>
-      <li>C. T. Tran, S. Kurmangaleev, "Futag: Automated fuzz target generator," IVMEM 2021. <a href="https://doi.org/10.1109/IVMEM53963.2021.00021">DOI</a></li>
-      <li>Certificate of Software Registration № 2021663344, Russian Federation (2021).</li>
-    </ol>
+<h2>Publications</h2>
+<ul>
+<li>T.-N. Tran, H.-P. Dang, D.-P. Nguyen, <b>C.-T. Tran</b>, D.-T. Truong. <span class="t">An artificial intelligence approach to intrusion detection in smart home IoT environments.</span> Computational Intelligence in Engineering Science, CCIS, Springer, 2026, pp. 578–596. <a href="https://doi.org/10.1007/978-3-032-21628-1_41">[doi]</a></li>
+<li><b>C. T. Tran</b>, P. Van Huy. <span class="t">A study on the application of large language models for library security testing under low-resource conditions.</span> ICCIES 2025, Springer, 2026. <a href="https://doi.org/10.1007/978-3-031-98164-7_19">[doi]</a></li>
+<li><b>C. T. Tran</b>. <span class="t">Improving fuzz testing efficiency via automated fuzz target generation.</span> Programming and Computer Software 51, 349–356, 2025. <a href="https://doi.org/10.1134/S0361768825700227">[doi]</a></li>
+<li><b>C. T. Tran</b>, D. Ponomarev, A. Kuznetsov. <span class="t">Research on automatic generation of fuzz-target for software library functions.</span> ISPRAS Open, 2022. <a href="https://doi.org/10.1109/ISPRAS57371.2022.10076871">[doi]</a></li>
+<li><b>Ч. Т. Тхиен</b>. <span class="t">Futag — автоматический генератор фаззинг-оберток для библиотек.</span> Ломоносовские чтения, МГУ, 2022.</li>
+<li><b>T. Thien</b>. <span class="t">Application of automatic code generation and fuzzing technology for C/C++ library testing.</span> En&amp;T, 2022.</li>
+<li><b>C. T. Tran</b>, S. Kurmangaleev. <span class="t">Futag: Automated fuzz target generator for testing software libraries.</span> IVMEM, 2021. <a href="https://doi.org/10.1109/IVMEM53963.2021.00021">[doi]</a></li>
+</ul>
+<p class="small" style="margin-top:10px">Software registration certificate № 2021663344, Russian Federation, 2021.</p>
 
-    <h2>Security Advisories &amp; CVEs</h2>
-    <ul>
-      <li><b>Spring AI</b> — <a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-j8ww-xv3j-7m39">CVE-2026-59493</a>: MCP Streamable HTTP server never evicts sessions, locking out new clients until restart (Moderate; affects 2.0.2).</li>
-      <li><b>Spring AI</b> — <a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-hh68-jxfc-5mhp">CVE-2026-47851</a>: <code>ParagraphPdfDocumentReader</code> loops without bound on a cyclic PDF outline (Moderate; affects 2.0.2).</li>
-      <li><b>Spring Data JPA</b> — <a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-f777-ggrw-j58m">GHSA-f777-ggrw-j58m</a>: AOT-generated repositories do not escape LIKE wildcards in StartingWith / EndingWith / Containing arguments (Moderate; affects 4.2.0).</li>
-      <li><b>Variation Swatches for WooCommerce</b> — WPScan submission #66074 (validated): Shop Manager+ stored XSS via attribute term name (affects &lt;= 1.0.14).</li>
-      <li><b>All-In-One Security (AIOS)</b> — WPScan submission #56340 (validated): unauthenticated login IP whitelist bypass via conflicting GET and POST actions (affects &lt;= 5.4.10).</li>
-      <li><b>next-firebase-auth-edge</b> (fixed in 1.13.0, all Moderate):
-        <ul>
-          <li><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-xqqq-2236-82c7">GHSA-xqqq-2236-82c7</a>: login route issues a new session for a revoked ID token although checkRevoked is enabled.</li>
-          <li><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-hpp2-x7v5-v8mh">GHSA-hpp2-x7v5-v8mh</a>: redirectToLogin privatePaths check can be bypassed with a percent-encoded path.</li>
-          <li><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-rqhr-vwc7-2hp2">GHSA-rqhr-vwc7-2hp2</a>: getTokens accepts the session cookie of an expired, disabled or revoked user.</li>
-        </ul>
-      </li>
-    </ul>
+<h2>Disclosed vulnerabilities</h2>
+<table>
+<tr><td><a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-j8ww-xv3j-7m39">CVE-2026-59493</a></td><td>Spring AI 2.0.2: MCP Streamable HTTP server never evicts sessions.</td></tr>
+<tr><td><a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-hh68-jxfc-5mhp">CVE-2026-47851</a></td><td>Spring AI 2.0.2: unbounded loop on a cyclic PDF outline in ParagraphPdfDocumentReader.</td></tr>
+<tr><td><a href="https://github.com/spring-projects/security-advisories/security/advisories/GHSA-f777-ggrw-j58m">GHSA-f777-ggrw-j58m</a></td><td>Spring Data JPA 4.2.0: LIKE wildcards not escaped in AOT-generated repositories.</td></tr>
+<tr><td><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-xqqq-2236-82c7">GHSA-xqqq-2236-82c7</a></td><td>next-firebase-auth-edge &lt; 1.13.0: login route accepts revoked ID tokens.</td></tr>
+<tr><td><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-hpp2-x7v5-v8mh">GHSA-hpp2-x7v5-v8mh</a></td><td>next-firebase-auth-edge &lt; 1.13.0: privatePaths bypass with a percent-encoded path.</td></tr>
+<tr><td><a href="https://github.com/awinogrodzki/next-firebase-auth-edge/security/advisories/GHSA-rqhr-vwc7-2hp2">GHSA-rqhr-vwc7-2hp2</a></td><td>next-firebase-auth-edge &lt; 1.13.0: getTokens accepts sessions of revoked users.</td></tr>
+<tr><td>WPScan #66074</td><td>Variation Swatches for WooCommerce ≤ 1.0.14: stored XSS via attribute term name.</td></tr>
+<tr><td>WPScan #56340</td><td>All-In-One Security ≤ 5.4.10: login IP whitelist bypass.</td></tr>
+</table>
 
-    <h2>Certificates</h2>
-    <ul>
-      <li>IBM Data Science Professional Certificate</li>
-      <li>IBM Generative AI Essentials for Data Science</li>
-      <li>IBM Applied Data Science Capstone</li>
-      <li>IBM Data Analysis with Python</li>
-      <li>Counteracting Computer Terrorism</li>
-      <li>Kancellar.hu - Ethical Hacking</li>
-    </ul>
+<h2>Experience</h2>
+<table>
+<tr><td>now</td><td>Director of Cyber Offensive Security, VinSOC</td></tr>
+<tr><td>now</td><td>Researcher, VinUni</td></tr>
+<tr><td>2025–2026</td><td>Researcher, VinSOC</td></tr>
+<tr><td>2025–2026</td><td>Lecturer, Faculty of IT, Ton Duc Thang University</td></tr>
+<tr><td>2023–2025</td><td>Lecturer, FPT University</td></tr>
+<tr><td>2020–2023</td><td>Team lead, program analysis, ISP RAS, Moscow</td></tr>
+</table>
 
-    <h2>Contact</h2>
-    <p class="contact">
-      📧 Email: <a href="mailto:tranchithien@tdtu.edu.vn">tranchithien@tdtu.edu.vn</a><br />
-      🌐 Website: <a href="https://thientc.github.io/">https://thientc.github.io/</a>
-    </p>
-  </div>
+<h2>Education</h2>
+<table>
+<tr><td>2019–2023</td><td>PhD in Computer Science, Moscow Institute of Physics and Technology</td></tr>
+<tr><td>2004–2010</td><td>Engineer's degree (with excellence), Computer Software Engineering, Tomsk Polytechnic University</td></tr>
+</table>
+
+<footer>Last updated December 2026.</footer>
+</div>
 </body>
 </html>
