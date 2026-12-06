@@ -45,7 +45,11 @@ footer{margin-top:50px;font-size:14px;color:#6f6a60}
 
 <h2>Selected projects</h2>
 <div class="proj">
-<p><b><a href="https://github.com/ispras/Futag">Futag</a></b> &mdash; automated fuzz target generator for software libraries.</p>
+<p><b><a href="https://github.com/vinsoc-cyber/VulnHunterX">VulnHunterX</a></b> &mdash; static analysis combined with LLM-based bug verification.</p>
+<p>Static analyzers report many findings, and most of the effort goes into deciding which ones are real. VulnHunterX runs CodeQL, Semgrep or Opengrep on a project, gathers the surrounding repository context for each finding, and uses an LLM to verify it, producing a JSON verdict per finding and a Markdown report. The pipeline is prepare &rarr; analyze &rarr; verify &rarr; report, available as a command-line tool and a Python API.</p>
+<p class="meta">Python &middot; PolyForm Noncommercial 1.0.0 &middot; VinSOC &middot; presented at HKHACK 2026 and Ivannikov Readings 2026 &middot; <a href="https://github.com/vinsoc-cyber/VulnHunterX">github.com/vinsoc-cyber/VulnHunterX</a></p>
+
+<p style="margin-top:22px"><b><a href="https://github.com/ispras/Futag">Futag</a></b> &mdash; automated fuzz target generator for software libraries.</p>
 <p>Writing fuzz targets by hand for a large C/C++ library is slow, so most of its API never gets fuzzed. Futag analyzes the library with Clang while it builds, records its types, functions and the dependencies between them, and then generates fuzz targets for libFuzzer or AFL++. If code that uses the library is available, it also extracts real call sequences from it and builds targets from those contexts.</p>
 <p>Applied to json-c, PostgreSQL, curl, OpenSSL, pugixml and libopus; for json-c it generated over 3,000 targets in three minutes. Bugs found and fixed upstream in libpng, tinyxml2 and pugixml.</p>
 <p class="meta">C++ / Python &middot; built on LLVM and Clang &middot; GPL-3.0 &middot; developed at ISP RAS, lead author &middot; <a href="https://github.com/ispras/Futag">github.com/ispras/Futag</a></p>
